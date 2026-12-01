@@ -10,4 +10,9 @@ Spring boot
 Java 17
 Gradle
 
+
+test:
+
+Jacoco
+
 Arquitecture: Layers
