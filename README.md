@@ -18,5 +18,6 @@ Jacoco
 docs:
 
 Open Api
+swagger
 
 Arquitecture: Layers
